@@ -1,3 +1,5 @@
+### Dear Manager,
+
 First of all, thank you very much for giving me the chance to have this assignment, which I cherish very much. I'm always looking forward to join RingCentral.
 
 After received this assignment, I did some pre-work as follows:
@@ -59,3 +61,7 @@ In general, the final choice of which way to solve this pain point remains to be
 The Axure Prototype File of these two PRDs are as follows:
 
 [Service Web.rp](https://github.com/Lirc1024/RingCentral-Assignment/blob/main/Service%20Web.rp)
+
+### Sincerely,
+
+### Alex Lee
