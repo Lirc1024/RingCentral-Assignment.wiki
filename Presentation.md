@@ -44,7 +44,7 @@ After consulting the existing collected information, I noticed that **Muti-Site*
 
 Also, I noticed that the **E911** function can provide end-user's location information, but I didn't use E911 to solve the pain point after consideration, because I was not sure about the usage habits of admin and end-users on the E911 function and whether the address they filled in can be used as the verification of number attribution.
 
-By operating the system,I found that the **'Department'** in Service Web exists only as a single field and it can only be edited through text-box. which is unreasonable. **if I could make 'Department' into a functional module, add location attributes in it, and allow admin to add end-users into this module, in this case, when admin is adding a new end-user, by selecting its department belonging, the pain point will be solved.**
+By operating the system,I found that the **'Department'** in Service Web exists only as a single field and it can only be edited through text-box. **if I could make 'Department' into a functional module, add location attributes in it, and allow admin to add end-users into this module, in this case, when admin is adding a new end-user, by selecting its department belonging, the pain point will be solved.**
 
 Therefore, I outputed the **PRD of optimize end-user's phone number configuration process by 'Department Management'**.
 
