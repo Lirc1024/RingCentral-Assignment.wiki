@@ -22,7 +22,7 @@ Service Web Function Module Mind Map File: [Service Web Function Module.xmind](h
 
 Based on the above preliminary understanding of the company's business and system functions, I began to deal with this assignment.
  
-At the beginning of identifying pain points, I found that with existing information, is hard to identify the specific causes of pain points as well as the rules for checking number configuration errors. 
+At the beginning of identifying pain points, I found that with existing information, is hard to identify the specific causes of pain points as well as the rules for checking phone number configuration errors. 
 
 As a product manager, I think is very important to clarify the requirements, rather than determine the requirements through speculation, so I asked HR for further details.
 
