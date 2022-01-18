@@ -8,7 +8,7 @@ After received this assignment, I did some pre-work as follows:
 
 Service Web Function Nodes Mind Map File: [Service Web Functions Nodes.xmind](https://github.com/Lirc1024/RingCentral-Assignment/blob/main/Service%20Web.xmind)
 
-Service Web Function Module Mind Map Picture: [Service Web Function Module Mind Map](https://github.com/Lirc1024/RingCentral-Assignment/blob/main/Service%20Web%20Function%20Module.png)
+Service Web Function Module Mind Map Picture: [Service Web Function Module Mind Map](https://github.com/Lirc1024/RingCentral-Assignment/blob/main/Service%20Web%20Function%20Module.png) (The Picture is large, requires to scroll down a little after enter the page )
 
 Service Web Function Module Mind Map File: [Service Web Function Module.xmind](https://github.com/Lirc1024/RingCentral-Assignment/blob/main/Service%20Web%20Function%20Module.xmind)
 
