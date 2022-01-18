@@ -40,7 +40,7 @@ The above three methods can solve the pain points at the source, and avoid the s
 
 However, these methods still need further requirements collection and discussion, so I began to design functions by existing information.
   
-After consulting the existing collected information, I noticed that **Muti-Site** Function can be the carrier of location information collection for end-users, pain point can be solved by checking if end-user's number attribute equals its site, but since my existing standard version Service Web does not have this function,I can only seek another way to collect end-users' location information. 
+After consulting the existing collected information, I noticed that **Muti-Site** Function can be the carrier of location information collection for end-users, pain point can be solved by checking if end-user's number attribution equals its site, but since my existing standard version Service Web does not have this function,I can only seek another way to collect end-users' location information. 
 
 Also, I noticed that the **E911** function can provide end-user's location information, but I didn't use E911 to solve the pain point after consideration, because I was not sure about the usage habits of admin and end-users on the E911 function and whether the address they filled in can be used as the verification of number attribution.
 
