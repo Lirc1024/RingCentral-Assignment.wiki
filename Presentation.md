@@ -34,7 +34,7 @@ In essence, the root cause of this pain point is **the lack of location informat
 
 1. Obtain the location information of end-users from the upstream system through API, such as OA system, ERP system, etc;
 2. If there is no upstream system, seek other automatic end-users' location acquisition methods, such as cookies;
-3. If there is no automatic acquisition method, seek a way to obtain the location information of the end user before the administrator assigns the number to them.
+3. If there is no automatic acquisition method, seek a way to obtain the location information of the end user before the admin assigns the number to them.
 
 The above three methods can solve the pain points at the source, and avoid the subsequent consumption of resources to a great extent.
 
