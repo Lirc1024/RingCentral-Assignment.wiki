@@ -52,7 +52,7 @@ Therefore, I outputed the **PRD of optimize end-user's phone number configuratio
 
 However, there are still some doubts about this implementation method. First, it is hard to determine whether admin knows the user's department when adding users. Second, the workload is too large for a single iteration.
 
-**Therefore, I tried to solved this pain point in an easier way, and implemented it by simply letting end-users to fill their location when they are activing their account. **So I outputed the **PRD of optimize end-user's phone number configuration process by 'Filling Location during Active End-User's Account'**.
+Therefore, I tried to solved this pain point in an easier way, and implemented it by **simply letting end-users to fill their location when they are activing their account**.So I outputed the **PRD of optimize end-user's phone number configuration process by 'Filling Location during Active End-User's Account'**.
 
 [PRD of optimize end-user's phone number configuration process by 'Filling Location during Active End-User's Account'](https://github.com/Lirc1024/RingCentral-Assignment/blob/main/Version.2-PRD-End%20User's%20Phone%20Number%20Configuration%20Optmization%20.pdf)
 
